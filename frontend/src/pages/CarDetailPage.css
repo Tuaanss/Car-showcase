@@ -1,0 +1,528 @@
+.car-detail-page {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #1a1a1a;
+  padding-top: 70px;
+  padding-bottom: 3rem;
+}
+
+.breadcrumb-nav {
+  max-width: 1400px;
+  margin: 2rem auto 2rem;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.breadcrumb-nav a {
+  color: rgba(0, 0, 0, 0.6);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumb-nav a:hover {
+  color: #800020;
+}
+
+.breadcrumb-separator {
+  color: rgba(0, 0, 0, 0.4);
+  margin: 0 0.25rem;
+}
+
+.breadcrumb-current {
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+.car-detail-header {
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.car-detail-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #1a1a1a;
+}
+
+.car-category {
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.car-price-large {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.car-detail-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 3rem;
+}
+
+.car-media-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.view-mode-toggle {
+  display: flex;
+  gap: 1rem;
+  background: rgba(0, 0, 0, 0.05);
+  padding: 0.5rem;
+  border-radius: 0;
+}
+
+.toggle-btn {
+  flex: 1;
+  padding: 0.75rem 1.5rem;
+  background: transparent;
+  border: none;
+  color: rgba(0, 0, 0, 0.7);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 0;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn.active {
+  background: #800020;
+  color: #fff;
+}
+
+.toggle-btn:hover:not(.active) {
+  background: rgba(0, 0, 0, 0.05);
+  color: #1a1a1a;
+}
+
+.image-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.main-image {
+  width: 100%;
+  height: 500px;
+  border-radius: 0;
+  overflow: hidden;
+  background: #f5f5f5;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumbnail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+}
+
+.thumbnail {
+  aspect-ratio: 4/3;
+  border-radius: 0;
+  overflow: hidden;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  background: #f5f5f5;
+}
+
+.thumbnail:hover {
+  border-color: rgba(0, 0, 0, 0.3);
+  transform: scale(1.05);
+}
+
+.thumbnail.active {
+  border-color: #800020;
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.car-3d-section {
+  width: 100%;
+  height: 600px;
+  border-radius: 0;
+  overflow: hidden;
+  background: #f5f5f5;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.car-video-inline {
+  width: 100%;
+  border-radius: 0;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.video-iframe-wrapper {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 */
+}
+
+.video-iframe-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.car-info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.car-description h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: #1a1a1a;
+}
+
+.car-description p {
+  line-height: 1.8;
+  color: rgba(0, 0, 0, 0.8);
+  font-size: 1.05rem;
+}
+
+.car-specifications {
+  margin-top: 0.5rem;
+}
+
+.car-specifications h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+.specs-grid {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.spec-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.spec-label {
+  color: rgba(0, 0, 0, 0.7);
+  font-size: 0.96rem;
+}
+
+.spec-value {
+  color: #1a1a1a;
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+/* Khối thông số kỹ thuật dưới giống layout Porsche:
+   ảnh xe bên trái, bảng thông số bên phải */
+
+.car-spec-section {
+  max-width: 1400px;
+  margin: 3rem auto 0;
+  padding: 0 2rem;
+}
+
+.car-spec-header h2 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.car-spec-content {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.car-spec-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.car-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+  align-items: flex-start;
+}
+
+/* Nút đặt lịch / panel đặt lịch */
+
+.primary-booking-btn {
+  padding: 0.9rem 1.8rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 0;
+  border: none;
+  cursor: pointer;
+  background: #800020;
+  color: #fff;
+  transition: all 0.3s ease;
+  align-self: stretch;
+}
+
+.primary-booking-btn:hover {
+  background: #600018;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(128, 0, 32, 0.35);
+}
+
+.booking-panel {
+  margin-top: 0.75rem;
+  padding: 1rem 1.25rem;
+  border-radius: 0;
+  background: #f8f9fa;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.booking-type-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.booking-type-btn {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border-radius: 0;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  background: #ffffff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.booking-type-btn.active {
+  background: #1a1a1a;
+  color: #fff;
+  border-color: #1a1a1a;
+}
+
+.booking-type-btn:hover:not(.active) {
+  background: #f0f0f0;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.booking-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.booking-field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.booking-field label {
+  font-size: 0.85rem;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.booking-field input {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  font-size: 0.95rem;
+}
+
+.time-slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.time-slot-btn {
+  min-width: 70px;
+  padding: 0.4rem 0.6rem;
+  border-radius: 0;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  background: #ffffff;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.time-slot-btn.selected {
+  background: #1a1a1a;
+  color: #fff;
+  border-color: #1a1a1a;
+}
+
+.time-slot-btn.booked {
+  background: #e5e5e5;
+  color: rgba(0, 0, 0, 0.4);
+  border-color: rgba(0, 0, 0, 0.15);
+  cursor: not-allowed;
+}
+
+.time-slot-btn:not(.booked):hover {
+  background: #f3f3f3;
+}
+
+.submit-booking-btn {
+  margin-top: 0.25rem;
+  padding: 0.8rem 1.6rem;
+  border-radius: 0;
+  border: none;
+  background: #1a1a1a;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: stretch;
+}
+
+.submit-booking-btn:hover {
+  background: #000000;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-btn,
+.test-drive-btn {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-btn {
+  background: #800020;
+  color: #fff;
+}
+
+.contact-btn:hover {
+  background: #600018;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(128, 0, 32, 0.4);
+}
+
+.test-drive-btn {
+  background: transparent;
+  color: #1a1a1a;
+  border: 2px solid #1a1a1a;
+}
+
+.test-drive-btn:hover {
+  background: rgba(0, 0, 0, 0.05);
+  transform: translateY(-2px);
+}
+
+/* Nút so sánh thông số */
+
+.compare-btn {
+  padding: 0.8rem 1.6rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 0;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  background: #ffffff;
+  color: #1a1a1a;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: stretch;
+}
+
+.compare-btn:hover {
+  background: #f5f5f5;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.not-found {
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+.not-found h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.not-found a {
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+.not-found a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+  .car-detail-content {
+    grid-template-columns: 1fr;
+  }
+
+  .car-3d-section {
+    height: 500px;
+  }
+}
+
+@media (max-width: 768px) {
+  .car-detail-header h1 {
+    font-size: 2rem;
+  }
+
+  .main-image {
+    height: 300px;
+  }
+
+  .thumbnail-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .booking-row {
+    flex-direction: column;
+  }
+}
